@@ -1,0 +1,17 @@
+{
+  "name": "AeroCare AC Repair Dubai",
+  "short_name": "AeroCare",
+  "description": "AC repair, AC maintenance, and AC cleaning services in Dubai.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3efe6",
+  "theme_color": "#0f2530",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

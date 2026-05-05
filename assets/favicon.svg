@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">AeroCare favicon</title>
+  <desc id="desc">Rounded square icon with stylized letter A for AeroCare</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d8695" />
+      <stop offset="100%" stop-color="#d2912f" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="34" fill="url(#bg)" />
+  <path
+    d="M64 24L98 104H80L73 86H55L48 104H30L64 24ZM64 53L59 66H69L64 53Z"
+    fill="#ffffff"
+  />
+  <path d="M32 98C45 90 56 87 68 87C81 87 92 90 102 97" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-width="6" opacity="0.72" />
+</svg>
